@@ -70,3 +70,26 @@ def uploadfile(file)
   return path2
 end
 ```
+## 追記
+上は記事へのコメントを保存するコードであるが、保存ファイルは記事の投稿時に作成している(単に```File.open('/path/to/file.txt','w+')```すればよい)
+```
+post '/submit' do
+  uploadfile = params[:file]
+  imgpass = uploadfile(uploadfile)#識別子つきで保存
+  title = params[:title]
+  comment = params[:comment]
+  author = params['author_sysid'];
+  uniquestr = uniquestring_maker()
+  Talk.create(:sysid=>uniquestr,:title=>title,:comment=>comment,:title_img=>imgpass,:author=>author)
+  data = Talk.where(:sysid=>uniquestr)
+  time=data[0]['date']
+  array = Array.new
+  File.open('./public/files/'+uniquestr+'.txt','w+') do |file|  #<=これ
+    file.close
+  end
+  File.open('./public/ver_files/'+uniquestr+'_ver.txt','w+') do |file|  #<=これ
+    file.write(file.mtime);
+    file.close
+  end
+end
+```
