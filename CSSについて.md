@@ -13,3 +13,6 @@
     - 継承させる場合:値にinheritを指定する
 
 [スタイルの継承](http://www.htmq.com/csskihon/008.shtml)
+```
+border:inherit;
+```
