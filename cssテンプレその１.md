@@ -33,3 +33,4 @@ ul:after { クリアフィックスの記述 }
 ```
 line-height:"親要素の高さ"
 ```
+[行の高さを指定する](http://www.htmq.com/style/line-height.shtml)
