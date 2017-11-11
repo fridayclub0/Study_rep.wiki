@@ -26,11 +26,15 @@ sqlite> .tables
 ```
 ### テーブルの作成(今回はテーブル名「tests」とした)
 ```
-sqlite> create tables tests(
+sqlite> create table tests(
       > my_id integer primary key,
       > my_str text,
       > my_time timestamp default current_timestamp
       > );
+```
+### 作ったテーブルの構造確認
+```
+sqlite> pragma table_info('作ったテーブル名');
 ```
 ### 作ったテーブルにデータを入れてみる
 ```
