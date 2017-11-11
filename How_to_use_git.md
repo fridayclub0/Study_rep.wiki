@@ -1,6 +1,7 @@
-- git clone			:クローンするリポジトリ
-- git add	addfile			:コミットの要素を追加する
-- git commit -m "commit massage"	:コミットを確定する
+クローンするリポジトリのURLを記入  
+```git clone "リポジトリのURL"```
+- git add "追加するファイルの名前"	:コミットの要素（ファイル、ディレクトリ）を追加する
+- git commit -m "commit massage（コメント）"	:コミットを確定する
 - git push 			:コミットをpushする
 - git pull 			:
     - origin 	:pushする先のリポジトリ
