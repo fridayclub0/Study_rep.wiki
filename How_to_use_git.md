@@ -29,3 +29,21 @@
 
 # branch（えだ）
 ## git checkout -b <branchname> :ブランチを作りながら移動
+
+git push した際にrejectされたときの対処  
+```
+$ git push origin master
+Username for 'https://github.com':
+Password for 'https://teckawa@github.com':
+To https://github.com/fridayclub0/Study_rep.git
+ ! [rejected]        master -> master (fetch first)
+error: failed to push some refs to 'https://github.com/fridayclub0/Study_rep.git'
+hint: Updates were rejected because the remote contains work that you do
+hint: not have locally. This is usually caused by another repository pushing
+hint: to the same ref. You may want to first integrate the remote changes
+hint: (e.g., 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+```
+
+他の人がpushしていたなどでリモートが変更されていた場合に起きるらしい  
+一度git pullするとpushがうまくいく模様
