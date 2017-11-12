@@ -29,8 +29,8 @@
 
 # branch（えだ）
 ## git checkout -b <branchname> :ブランチを作りながら移動
-
-git push した際にrejectされたときの対処  
+---
+# git push した際にrejectされたときの対処  
 ```
 $ git push origin master
 Username for 'https://github.com':
@@ -46,4 +46,6 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 ```
 
 他の人がpushしていたなどでリモートが変更されていた場合に起きるらしい  
-一度git pullするとpushがうまくいく模様
+一度git pullするとpushがうまくいく模様  
+
+[git pushがrejectされたときの解決方法URLまとめ](https://qiita.com/kaw/items/767deb773223fe013ada)
