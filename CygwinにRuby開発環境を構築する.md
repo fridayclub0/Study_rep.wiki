@@ -9,10 +9,13 @@
         - make
 ### cygwinを入れよう
 [Windows10にcygwinをいれる](http://digitalbox.jp/cygwin-on-windows10/)
-#### セットアップ
+#### セットアップの時点で入れるもの
+- gccコンパイラ c,c++,fortran
+- lynx
+- 
 ### cygwin入れたらまずやること
-[cygwin環境設定](http://www.yc.tcu.ac.jp/~yamada/doc/cygwin/0102.html)
-
+[cygwin環境設定](http://www.yc.tcu.ac.jp/~yamada/doc/cygwin/0102.html)  
+[rubyの環境開発を構築](http://seeku.hateblo.jp/entry/2013/06/14/092539)
 ### apt-cygを入れよう
 
 ### rbenv、rubyを入れる
