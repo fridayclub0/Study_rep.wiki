@@ -8,10 +8,16 @@
         - vim
         - make
  
+### cygwin入れたらまずやること
+[cygwin環境設定](http://www.yc.tcu.ac.jp/~yamada/doc/cygwin/0102.html)
 
+### apt-cygを入れよう
+
+### rbenv、rubyを入れる
 
 - rbenvでrubyを入れるまで⇒```http://seeku.hateblo.jp/entry/2013/06/14/092539```
 ### つまりどころその２(rbenvにopensslを入れる)
+
 #### まずmakefileについて  
 [Makefileことはじめ](https://qiita.com/kasei-san/items/ad25df63260e86c5cc71)
 
@@ -51,8 +57,5 @@ configureでシステムの環境を検出し、makeで実際に構築、 make i
 [パラツリ紀](http://paralleltree.hatenablog.com/entry/2015/05/30/091627)
 
 .../ext/openssl内のMakefileだが編集してもなぜかmake時なのか元に戻る。もう一回編集したら問題なかった  
-メモ：arch_hdrの値が「""」がついていておかしいので直してみたら治った
-
-
-
+メモ：arch_hdrの値が「""」がついていておかしいので直してみたら治った  
 ## ・・・逐次追加します
