@@ -8,14 +8,14 @@
 - 
 ### cygwin入れたらまずやること
 - [ユーザー名変更](http://takuya-1st.hatenablog.jp/entry/20120713/1344805235)  
-- [rubyの環境開発を構築](http://seeku.hateblo.jp/entry/2013/06/14/092539)
 ### apt-cygを入れよう
 - apt-cygスクリプトを/usr/local/binに突っ込むだけ[apt-cygをいれる](http://digitalbox.jp/cygwin-apt-cyg/)
+### rbenv、rubyをいれる
+[rubyの環境開発を構築](http://seeku.hateblo.jp/entry/2013/06/14/092539)
 - apt-cygで色々入れる
 
-### rbenv、rubyを入れる
+[rbenvでrubyを入れるまで](http://seeku.hateblo.jp/entry/2013/06/14/092539)
 
-- rbenvでrubyを入れるまで⇒```http://seeku.hateblo.jp/entry/2013/06/14/092539```
 ### つまりどころその２(rbenvにopensslを入れる)
 
 #### まずmakefileについて  
