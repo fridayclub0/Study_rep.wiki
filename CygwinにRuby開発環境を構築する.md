@@ -5,7 +5,7 @@
 #### セットアップの時点で入れるもの
 - gccコンパイラ c,c++,fortran (rubyでのopenssl構築に必要になる)
 - lynx (apt-cygするのに必要)
-- 
+- wget
 ### cygwin入れたらまずやること
 - [ユーザー名変更](http://takuya-1st.hatenablog.jp/entry/20120713/1344805235)  
 ### apt-cygを入れよう
@@ -54,8 +54,7 @@ configureでシステムの環境を検出し、makeで実際に構築、 make i
 
 
 
-[パラツリ紀](http://paralleltree.hatenablog.com/entry/2015/05/30/091627)
+[パラツリ紀](http://paralleltree.hatenablog.com/entry/2015/05/30/091627)  
+これについてはこれパラツリ紀どうりに進めればいける（tor_srcdirについてはインストールしたrubyのソースファイルへのパス）
 
-.../ext/openssl内のMakefileだが編集してもなぜかmake時なのか元に戻る。もう一回編集したら問題なかった  
-メモ：arch_hdrの値が「""」がついていておかしいので直してみたら治った  
 ## ・・・逐次追加します
