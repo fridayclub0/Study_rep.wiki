@@ -1,13 +1,17 @@
 ### cygwinを入れよう
-[Windows10にcygwinをいれる](http://digitalbox.jp/cygwin-on-windows10/)
+[Windows10にcygwinをいれる](http://digitalbox.jp/cygwin-on-windows10/)  
+- インストールする場所を決める
+- setup.exeをダウンロードし、そこにダウンロード
 #### セットアップの時点で入れるもの
 - gccコンパイラ c,c++,fortran (rubyでのopenssl構築に必要になる)
 - lynx (apt-cygするのに必要)
 - 
 ### cygwin入れたらまずやること
-[cygwin環境設定](http://www.yc.tcu.ac.jp/~yamada/doc/cygwin/0102.html)  
-[rubyの環境開発を構築](http://seeku.hateblo.jp/entry/2013/06/14/092539)
+- [ユーザー名変更](http://takuya-1st.hatenablog.jp/entry/20120713/1344805235)  
+- [rubyの環境開発を構築](http://seeku.hateblo.jp/entry/2013/06/14/092539)
 ### apt-cygを入れよう
+- apt-cygスクリプトを/usr/local/binに突っ込むだけ[apt-cygをいれる](http://digitalbox.jp/cygwin-apt-cyg/)
+- apt-cygで色々入れる
 
 ### rbenv、rubyを入れる
 
