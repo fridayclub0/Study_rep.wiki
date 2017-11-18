@@ -1,17 +1,8 @@
-- Cygwinのダウンロード
-    - ダウンロードは```http://www.cygwin.com```からsetup-x86_64.exeをダウンロード
-    - パッケージ
-        - c,c++,fortran
-        - wget: Utility to retreave ...(略)```、
-        - git :(Devel/git、Devel/git-completion、Devel/git-cvs、Debug/git-debuginfo、Devel/git-email、Devel/git-gui、Devel/git-svn、Devel/gitk
-        - curl
-        - vim
-        - make
 ### cygwinを入れよう
 [Windows10にcygwinをいれる](http://digitalbox.jp/cygwin-on-windows10/)
 #### セットアップの時点で入れるもの
-- gccコンパイラ c,c++,fortran
-- lynx
+- gccコンパイラ c,c++,fortran (rubyでのopenssl構築に必要になる)
+- lynx (apt-cygするのに必要)
 - 
 ### cygwin入れたらまずやること
 [cygwin環境設定](http://www.yc.tcu.ac.jp/~yamada/doc/cygwin/0102.html)  
