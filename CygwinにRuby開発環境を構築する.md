@@ -7,7 +7,9 @@
         - curl
         - vim
         - make
- 
+### cygwinを入れよう
+[Windows10にcygwinをいれる](http://digitalbox.jp/cygwin-on-windows10/)
+#### セットアップ
 ### cygwin入れたらまずやること
 [cygwin環境設定](http://www.yc.tcu.ac.jp/~yamada/doc/cygwin/0102.html)
 
