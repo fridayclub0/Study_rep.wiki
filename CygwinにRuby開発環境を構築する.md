@@ -50,7 +50,8 @@ configureでシステムの環境を検出し、makeで実際に構築、 make i
 
 [パラツリ紀](http://paralleltree.hatenablog.com/entry/2015/05/30/091627)
 
-.../ext/openssl内のMakefileだが編集してもなぜかmake時なのか元に戻る。もう一回編集したら問題なかった
+.../ext/openssl内のMakefileだが編集してもなぜかmake時なのか元に戻る。もう一回編集したら問題なかった  
+メモ：arch_hdrの値が「""」がついていておかしいので直してみたら治った
 
 
 
